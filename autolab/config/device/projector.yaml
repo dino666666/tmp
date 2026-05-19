@@ -1,0 +1,13 @@
+# Device check switches for STR stability tests.
+#
+# These values replace the 2.0 style `device.utils().is_check_*` globals.
+# In CI, the Worker can override them through task env parameters.
+
+checks:
+  network: true
+  charging: true
+  bluetooth: true
+  look: false
+  fan: true
+  dlp: true
+

@@ -1,0 +1,6 @@
+allure-pytest
+django
+pytest
+pyyaml
+waitress
+
